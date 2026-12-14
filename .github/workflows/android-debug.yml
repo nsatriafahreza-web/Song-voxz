@@ -38,8 +38,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q ProjectMusic-foundation.zip -d source
-
+          unzip -q ProjectMusic-foundation-SDK36.zip -d source
       - name: Build VOXZ APK
         run: |
           cd source/Auvalys-main
