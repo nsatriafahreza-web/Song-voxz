@@ -31,14 +31,14 @@ jobs:
         run: yes | sdkmanager --licenses >/dev/null
 
       - name: Install Android SDK
-        run: sdkmanager --install "platforms;android-36" "build-tools;36.0.0"
-
+        run: sdkmanager --install "platforms;android-37.0" "build-tools;37.0.0"
+        
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
 
       - name: Extract project
-        run: |
-          unzip -q ProjectMusic-foundation-SDK36.zip -d source
+        run: | 
+          unzip -q ProjectMusic-foundation.zip -d source
       - name: Build VOXZ APK
         run: |
           cd source/Auvalys-main
